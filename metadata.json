@@ -1,0 +1,6 @@
+{
+  "name": "Let's learn",
+  "description": "An AI-powered smart learning companion that generates personalized study roadmaps, interactive quizzes, and answers complex academic queries in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

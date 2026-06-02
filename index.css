@@ -1,0 +1,339 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* 
+  =========================================
+  SOFT COGNITIVE CREAM & SILK GRAY THEME OVERRIDES
+  =========================================
+*/
+:root {
+  --color-cream-base: #f7f5ef;       /* Soft light room cream canvas */
+  --color-cream-inner: #ffffff;      /* Pure white for elevated panels */
+  --color-cream-sub: #eee9dc;        /* Medium silk cream gray for sub-elements */
+  --color-cream-input: #e6e0d2;      /* Gentle input well background */
+  --color-cream-border: #dfdacc;     /* Delicate warm concrete border */
+  
+  --color-text-dark: #2c2824;        /* Soft organic dark wood charcoal */
+  --color-text-medium: #615c55;      /* Quiet slate rock/cocoa grey */
+  --color-text-muted: #8b8577;       /* Gentle light warm stone gray */
+  
+  /* Literary / Organic Earth Brand Accents */
+  --color-accent-teal: #4b6366;      /* Slate sea green (excellent high-contrast action elements) */
+  --color-accent-purple: #7a6e8f;    /* Quiet lavender clay */
+  --color-accent-olive: #6c7352;     /* Calming sage / moss green */
+}
+
+/* Body global resetting */
+body {
+  background-color: var(--color-cream-base) !important;
+  color: var(--color-text-dark) !important;
+}
+
+/* Outer layout backdrop overrides */
+.bg-\[\#0f131e\] {
+  background-color: var(--color-cream-base) !important;
+}
+
+/* Header bar adjustments */
+.bg-\[\#0f131e\]\/50 {
+  background-color: rgba(247, 245, 239, 0.85) !important;
+  border-bottom: 1px solid var(--color-cream-border) !important;
+  box-shadow: 0 4px 20px rgba(130, 120, 110, 0.04) !important;
+}
+header.fixed.top-0 {
+  background-color: rgba(247, 245, 239, 0.85) !important;
+  border-bottom-color: var(--color-cream-border) !important;
+  box-shadow: 0 4px 20px rgba(130, 120, 110, 0.04) !important;
+}
+
+/* Panel Background Overrides */
+.bg-\[\#1b1f2b\] {
+  background-color: var(--color-cream-inner) !important;
+}
+.bg-\[\#1b1f2b\]\/60 {
+  background-color: rgba(255, 255, 255, 0.8) !important;
+}
+.bg-\[\#1b1f2b\]\/70 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+.bg-\[\#1b1f2b\]\/80 {
+  background-color: var(--color-cream-sub) !important;
+}
+.bg-\[\#262a36\] {
+  background-color: var(--color-cream-sub) !important;
+}
+.bg-\[\#262a36\]\/60 {
+  background-color: var(--color-cream-input) !important;
+}
+.bg-slate-900\/30 {
+  background-color: rgba(230, 224, 210, 0.4) !important;
+}
+.bg-slate-900\/40 {
+  background-color: rgba(230, 224, 210, 0.5) !important;
+}
+.bg-slate-950\/40 {
+  background-color: var(--color-cream-sub) !important;
+}
+
+/* Specific component and card styles */
+.glass-panel {
+  background: var(--color-cream-inner) !important;
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--color-cream-border) !important;
+  box-shadow: 0 10px 30px rgba(130, 120, 110, 0.05) !important;
+}
+
+.ai-card-glow {
+  border: 1px solid var(--color-cream-border) !important;
+  background: var(--color-cream-inner) !important;
+  box-shadow: 0 12px 36px rgba(120, 110, 95, 0.06) !important;
+}
+
+.glow-border {
+  border: 1px solid var(--color-cream-border) !important;
+  background: var(--color-cream-inner) !important;
+}
+.glow-border:hover {
+  border-color: var(--color-text-muted) !important;
+  box-shadow: 0 8px 30px rgba(120, 110, 95, 0.08) !important;
+}
+
+/* Primary text conversions to soft charcoal / warm cocoa */
+.text-\[\#dfe2f2\] {
+  color: var(--color-text-dark) !important;
+}
+.text-\[\#b9cacb\] {
+  color: var(--color-text-medium) !important;
+}
+.text-\[\#dbfcff\] {
+  color: var(--color-text-dark) !important;
+}
+.text-\[\#849495\] {
+  color: var(--color-text-muted) !important;
+}
+
+/* Accent highlight standard text */
+.text-\[\#00f0ff\] {
+  color: var(--color-accent-teal) !important;
+}
+.text-\[\#7000ff\] {
+  color: var(--color-accent-purple) !important;
+}
+.text-\[\#c3f400\] {
+  color: var(--color-accent-olive) !important;
+}
+
+/* Correct contrast for dark texts on inputs and boxes */
+.glass-panel h1, .glass-panel h2, .glass-panel h3, .glass-panel h4, .glass-panel h5, .glass-panel h6,
+.ai-card-glow h1, .ai-card-glow h2, .ai-card-glow h3, .ai-card-glow h4, .ai-card-glow h5, .ai-card-glow h6,
+main h1, main h2, main h3, main h4, main h5 {
+  color: var(--color-text-dark) !important;
+}
+
+.glass-panel p, .ai-card-glow p, main p {
+  color: var(--color-text-medium) !important;
+}
+
+.glass-panel .text-white, .ai-card-glow .text-white, main .text-white,
+.glass-panel .text-white\/90, .ai-card-glow .text-white\/90, main .text-white\/80 {
+  color: var(--color-text-dark) !important;
+}
+
+/* Adaptive Logo element styling to avoid transparency loss */
+span.text-transparent.bg-clip-text {
+  background: none !important;
+  background-clip: unset !important;
+  -webkit-background-clip: unset !important;
+  color: var(--color-text-dark) !important;
+  -webkit-text-fill-color: var(--color-text-dark) !important;
+}
+
+/* Background glowing orbs: change neon purple/cyan to elegant warm tea glow */
+.bg-\[\#00f0ff\]\/5 {
+  background-color: rgba(190, 175, 150, 0.14) !important;
+}
+.bg-\[\#7000ff\]\/5 {
+  background-color: rgba(180, 170, 190, 0.14) !important;
+}
+
+/* Overriding primary layout button components */
+.bg-\[\#00f0ff\] {
+  background-color: var(--color-accent-teal) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(75, 99, 102, 0.25) !important;
+}
+.bg-\[\#00f0ff\]:hover {
+  background-color: var(--color-text-dark) !important;
+  box-shadow: 0 6px 20px rgba(44, 40, 36, 0.3) !important;
+}
+.bg-\[\#00f0ff\] *,
+button.bg-\[\#00f0ff\] * {
+  color: #ffffff !important;
+}
+
+/* Muted secondary components and tag backgrounds */
+.bg-\[\#00f0ff\]\/10 {
+  background-color: rgba(75, 99, 102, 0.12) !important;
+}
+.bg-\[\#7000ff\]\/10 {
+  background-color: rgba(122, 110, 143, 0.12) !important;
+}
+.bg-\[\#c3f400\]\/10 {
+  background-color: rgba(108, 115, 82, 0.12) !important;
+}
+
+/* Highlight Olive button / items overrides */
+.bg-\[\#c3f400\] {
+  background-color: var(--color-accent-olive) !important;
+  color: #ffffff !important;
+}
+.bg-\[\#c3f400\] *,
+button.bg-\[\#c3f400\] * {
+  color: #ffffff !important;
+}
+
+/* Other elements inside buttons to stay white */
+span.bg-\[#00f0ff\] {
+  background-color: var(--color-accent-teal) !important;
+}
+
+/* Border overrides */
+.border-white\/5 {
+  border-color: rgba(130, 120, 110, 0.08) !important;
+}
+.border-white\/10 {
+  border-color: rgba(130, 120, 110, 0.12) !important;
+}
+.border-white\/15 {
+  border-color: rgba(130, 120, 110, 0.15) !important;
+}
+.border-white\/20 {
+  border-color: rgba(130, 120, 110, 0.20) !important;
+}
+.border-white\/30 {
+  border-color: rgba(130, 120, 110, 0.28) !important;
+}
+.border-white\/40 {
+  border-color: rgba(130, 120, 110, 0.35) !important;
+}
+.border-slate-800 {
+  border-color: var(--color-cream-border) !important;
+}
+.border-dashed {
+  border-color: var(--color-cream-border) !important;
+}
+.border-\[\#00f0ff\]\/20 {
+  border-color: rgba(75, 99, 102, 0.2) !important;
+}
+.border-\[\#00f0ff\]\/30 {
+  border-color: rgba(75, 99, 102, 0.3) !important;
+}
+.border-\[\#00f0ff\]\/40 {
+  border-color: rgba(75, 99, 102, 0.4) !important;
+}
+.border-\[\#7000ff\]\/20 {
+  border-color: rgba(122, 110, 143, 0.2) !important;
+}
+.border-\[\#c3f400\]\/20 {
+  border-color: rgba(108, 115, 82, 0.2) !important;
+}
+
+/* Progress-bar components */
+.progress-gradient {
+  background: linear-gradient(90deg, var(--color-accent-teal) 0%, var(--color-accent-olive) 100%) !important;
+}
+
+/* Buttons which were dark gray manually in code block */
+button.bg-slate-800,
+button.bg-\[\#1b1f2b\] {
+  background-color: var(--color-cream-inner) !important;
+  color: var(--color-text-dark) !important;
+  border: 1px solid var(--color-cream-border) !important;
+}
+button.bg-slate-800:hover,
+button.bg-\[\#1b1f2b\]:hover {
+  background-color: var(--color-cream-sub) !important;
+}
+
+/* Form input styling overrides */
+input[type="text"],
+textarea {
+  background-color: var(--color-cream-inner) !important;
+  border: 1px solid var(--color-cream-border) !important;
+  color: var(--color-text-dark) !important;
+}
+input[type="text"]:focus,
+textarea:focus {
+  background-color: var(--color-cream-inner) !important;
+  border-color: var(--color-accent-teal) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px var(--color-accent-teal) !important;
+}
+
+/* Active chat component overrides */
+.bg-\[\#1b1f2b\]\/40 {
+  background-color: var(--color-cream-sub) !important;
+  border-color: var(--color-cream-border) !important;
+}
+
+/* Quiz questions inactive options */
+button.border-white\/10.bg-white\/5 {
+  background-color: var(--color-cream-inner) !important;
+  border-color: var(--color-cream-border) !important;
+}
+button.border-white\/10.bg-white\/5:hover {
+  background-color: var(--color-cream-sub) !important;
+}
+
+/* Selected option states in quizzes */
+.border-\[\#00f0ff\].bg-\[\#00f0ff\]\/5 {
+  border-color: var(--color-accent-teal) !important;
+  background-color: rgba(75, 99, 102, 0.1) !important;
+}
+
+/* Adaptive diagram illustrations */
+img {
+  filter: sepia(0.12) contrast(0.95);
+}
+
+/* Brand logo top background */
+.bg-gradient-to-tr.from-\[\#00f0ff\].to-\[\#7000ff\] {
+  background-image: linear-gradient(135deg, var(--color-accent-teal), var(--color-accent-purple)) !important;
+  box-shadow: 0 4px 15px rgba(120, 110, 95, 0.15) !important;
+}
+
+/* Footer layout coloring */
+footer.bg-\[\#0a0e19\] {
+  background-color: var(--color-cream-sub) !important;
+  border-top: 1px solid var(--color-cream-border) !important;
+}
+footer.bg-\[\#0a0e19\] * {
+  color: var(--color-text-medium) !important;
+}
+footer.bg-\[\#0a0e19\] a:hover {
+  color: var(--color-accent-teal) !important;
+}
+
+/* Mastery curve chart updates */
+.bg-\[\#00f0ff\]\/3 {
+  background-color: rgba(75, 99, 102, 0.05) !important;
+}
+.bg-\[\#00f0ff\]\/60 {
+  background-color: rgba(75, 99, 102, 0.6) !important;
+}
+.bg-\[\#00f0ff\]\/20 {
+  background-color: rgba(75, 99, 102, 0.2) !important;
+}
+.bg-\[\#00f0ff\]\/30 {
+  background-color: rgba(75, 99, 102, 0.3) !important;
+}
+
+/* Scrollbars */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(120, 110, 95, 0.25) !important;
+}
